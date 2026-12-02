@@ -3,8 +3,8 @@
 Prepared by Fajar Rizwan, Fa24-BSCS-026, Section I, Lahore Garrison University.
 Web Technologies, BSCS Semester 5. This continues the Assignment 2 LGU Computing Society website.
 
-* **Repository URL:** _(add the GitHub repository link)_
-* **Live URL:** _(add the GitHub Pages link)_
+* **Repository URL:** https://github.com/26FajarRizwan/assignment3_lgusociety_fajar
+* **Live URL:** https://26fajarrizwan.github.io/assignment3_lgusociety_fajar/
 
 ## Files
 
