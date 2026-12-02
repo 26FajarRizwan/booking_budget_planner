@@ -3,8 +3,8 @@
 Prepared by Fajar Rizwan, Fa24-BSCS-026, Section I, Lahore Garrison University.
 Web Technologies, BSCS Semester 5. This continues the Assignment 2 LGU Computing Society website.
 
-* **Repository URL:** https://github.com/26FajarRizwan/assignment3_lgusociety_fajar
-* **Live URL:** https://26fajarrizwan.github.io/assignment3_lgusociety_fajar/
+* **Repository URL:** https://github.com/26FajarRizwan/booking_budget_planner
+* **Live URL:** https://bookingbudgetplanner.vercel.app
 
 ## Files
 
