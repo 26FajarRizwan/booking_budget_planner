@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LGU Computing Society | Activity Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header bar: seal and title, links to all three pages, join button -->
+  <header>
+    <div class="brand">
+      <img src="images/lgu-logo.png" width="52" height="52" alt="Official seal of Lahore Garrison University, with the motto Knowledge is Light">
+      <div>
+        <p>Lahore Garrison University</p>
+        <h1>LGU Computing Society</h1>
+      </div>
+    </div>
+    <nav aria-label="Main pages">
+      <a href="index.html">Home</a>
+      <a href="planner.html" class="current" aria-current="page">Activity Planner</a>
+      <a href="registration.html">Membership Request</a>
+    </nav>
+    <a class="join" href="registration.html">Join Now</a>
+  </header>
+
+  <main>
+
+    <!-- Page introduction. The rule values are filled in by planner.js from its constants. -->
+    <section class="panel" aria-labelledby="planner-heading">
+      <h2 id="planner-heading">Activity Planner</h2>
+      <p>Choose the December 2026 activities you want to join, enter the number of seats and add them to your plan. The quotation updates every time your plan changes.</p>
+      <ul class="rules">
+        <li id="rule-discount">Group discount rule</li>
+        <li id="rule-service">Service charge rule</li>
+        <li id="rule-quantity">Seat limit rule</li>
+        <li id="rule-clash">Time-slot clash rule</li>
+      </ul>
+    </section>
+
+    <div class="planner-layout">
+
+      <!-- Catalogue: cards are generated from the societyActivities array -->
+      <section class="panel" aria-labelledby="catalogue-heading">
+        <h2 id="catalogue-heading">Available activities</h2>
+        <div class="filters">
+          <div>
+            <label for="search-input">Search by name</label>
+            <input type="search" id="search-input" name="search" placeholder="For example: python">
+          </div>
+          <div>
+            <label for="category-filter">Category</label>
+            <select id="category-filter" name="category">
+              <option value="all">All categories</option>
+            </select>
+          </div>
+          <button type="button" id="show-all-btn" class="btn-outline">Show all</button>
+        </div>
+        <p id="catalogue-status" class="status-line" aria-live="polite"></p>
+        <div id="catalogue-list" class="catalogue"></div>
+      </section>
+
+      <div class="plan-column">
+
+        <!-- Selected items: rows are created by planner.js -->
+        <section class="panel" id="plan-section" aria-labelledby="plan-heading">
+          <h2 id="plan-heading">Your plan</h2>
+          <p id="plan-message" class="message" aria-live="polite"></p>
+          <div class="table-wrap">
+            <table class="plan-table">
+              <thead>
+                <tr>
+                  <th scope="col">Activity</th>
+                  <th scope="col" class="num">Price</th>
+                  <th scope="col">Seats</th>
+                  <th scope="col" class="num">Cost</th>
+                  <th scope="col"><span class="visually-hidden">Remove</span></th>
+                </tr>
+              </thead>
+              <tbody id="plan-body"></tbody>
+            </table>
+          </div>
+          <p id="plan-empty" class="empty-state">Your plan is empty. Add an activity from the list.</p>
+          <div class="plan-actions">
+            <button type="button" id="clear-plan-btn" class="btn-danger">Clear plan</button>
+          </div>
+        </section>
+
+        <!-- Quotation figures, updated with textContent -->
+        <section class="panel" id="quotation" aria-labelledby="quote-heading">
+          <h2 id="quote-heading">Quotation</h2>
+          <dl class="quote-list">
+            <div class="quote-row">
+              <dt>Distinct activities</dt>
+              <dd id="quote-count">0</dd>
+            </div>
+            <div class="quote-row">
+              <dt>Subtotal</dt>
+              <dd id="quote-subtotal">PKR 0.00</dd>
+            </div>
+            <div class="quote-row">
+              <dt id="quote-discount-label">Discount</dt>
+              <dd id="quote-discount">PKR 0.00</dd>
+            </div>
+            <div class="quote-row">
+              <dt>Service charge</dt>
+              <dd id="quote-service">PKR 0.00</dd>
+            </div>
+            <div class="quote-row quote-total">
+              <dt>Final total</dt>
+              <dd id="quote-total">PKR 0.00</dd>
+            </div>
+          </dl>
+          <p id="quote-note" class="hint"></p>
+        </section>
+
+        <!-- Budget check -->
+        <section class="panel" id="budget-section" aria-labelledby="budget-heading">
+          <h2 id="budget-heading">Check your budget</h2>
+          <label for="budget-input">Your budget (PKR)</label>
+          <div class="budget-row">
+            <input type="text" id="budget-input" name="budget" inputmode="decimal" placeholder="For example: 3500">
+            <button type="button" id="budget-btn">Check</button>
+          </div>
+          <p id="budget-result" class="budget-result" aria-live="polite">Enter a budget of 0 or more and press Check.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer with the seal, page links and contact details -->
+  <footer>
+    <div class="foot">
+      <div class="foot-col">
+        <div class="brand-mini">
+          <img src="images/lgu-logo.png" width="44" height="44" alt="Small seal of Lahore Garrison University">
+          <p>LGU Computing Society</p>
+        </div>
+        <p>Student society of the Department of Computer Science at Lahore Garrison University.</p>
+      </div>
+      <div>
+        <p class="foot-label">Pages</p>
+        <a href="index.html">Home</a>
+        <a href="planner.html">Activity Planner</a>
+        <a href="registration.html">Membership Request</a>
+      </div>
+      <address>
+        <p class="foot-label">Contact</p>
+        Department of Computer Science<br>
+        Lahore Garrison University, DHA Phase VI, Lahore<br>
+        <a href="mailto:computingsociety@lgu.edu.pk">computingsociety@lgu.edu.pk</a>
+      </address>
+    </div>
+    <p class="copy">Copyright 2026 LGU Computing Society. Prepared by Fajar Rizwan, Fa24-BSCS-026, Section I.</p>
+  </footer>
+
+  <!-- Scripts load at the end of the body: the HTML elements exist by then,
+       and data.js loads before planner.js so societyActivities is ready. -->
+  <script src="data.js"></script>
+  <script src="planner.js"></script>
+</body>
+</html>

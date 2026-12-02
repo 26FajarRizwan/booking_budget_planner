@@ -398,6 +398,7 @@ input[type="checkbox"] {
   grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   gap: 18px;
   align-items: start;
+  margin-top: 18px;
 }
 
 .planner-layout > section,
