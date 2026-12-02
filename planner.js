@@ -566,7 +566,12 @@ function renderQuotation() {
     document.getElementById("quote-count").textContent = quote.distinctItems;
     document.getElementById("quote-subtotal").textContent = formatMoney(quote.subtotal);
     document.getElementById("quote-discount-label").textContent = "Discount (" + DISCOUNT_PERCENT + "%)";
-    discountValue.textContent = "- " + formatMoney(quote.discount);
+    // Only show a minus sign when money is actually taken off.
+    if (quote.discount > 0) {
+      discountValue.textContent = "- " + formatMoney(quote.discount);
+    } else {
+      discountValue.textContent = formatMoney(0);
+    }
     document.getElementById("quote-service").textContent = formatMoney(quote.serviceCharge);
     document.getElementById("quote-total").textContent = formatMoney(quote.total);
     discountValue.classList.toggle("discount-on", quote.discountApplies);
