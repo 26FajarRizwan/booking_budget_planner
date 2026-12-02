@@ -1,0 +1,16 @@
+W3C Nu Html Checker results (https://validator.w3.org/nu/)
+Checked on: 02 December 2026, 21:40 (Pakistan time)
+Method: Validate by URI, live site https://bookingbudgetplanner.vercel.app
+
+=== https://bookingbudgetplanner.vercel.app/index.html
+Errors: 0  Warnings: 0
+Result: Document checking completed. No errors or warnings to show.
+
+=== https://bookingbudgetplanner.vercel.app/planner.html
+Errors: 0  Warnings: 0
+Result: Document checking completed. No errors or warnings to show.
+
+=== https://bookingbudgetplanner.vercel.app/registration.html
+Errors: 0  Warnings: 0
+Result: Document checking completed. No errors or warnings to show.
+

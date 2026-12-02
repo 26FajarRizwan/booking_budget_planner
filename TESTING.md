@@ -82,13 +82,15 @@ During every test, both browsers were listening for uncaught exceptions and `con
 
 ## HTML validation
 
-**Status: still to be done.** Upload index.html, planner.html and registration.html to the W3C Nu Html Checker at <https://validator.w3.org/nu/#file>, one at a time. Save each result as:
+All three pages were checked with the W3C Nu Html Checker (<https://validator.w3.org/nu/>) using **Validate by URI** on the live site, on 2 December 2026.
 
-* `screenshots/08-validation-index.png`
-* `screenshots/09-validation-planner.png`
-* `screenshots/10-validation-registration.png`
+| Page | Errors | Warnings | Result |
+|---|---|---|---|
+| https://bookingbudgetplanner.vercel.app/index.html | 0 | 0 | Document checking completed. No errors or warnings to show. |
+| https://bookingbudgetplanner.vercel.app/planner.html | 0 | 0 | Document checking completed. No errors or warnings to show. |
+| https://bookingbudgetplanner.vercel.app/registration.html | 0 | 0 | Document checking completed. No errors or warnings to show. |
 
-Then replace this status with the result (for example "No errors or warnings to show" for each page).
+Evidence: `validation/w3c-validation-results.txt` (validator output) and the screenshots `screenshots/08-validation-index.png`, `09-validation-planner.png` and `10-validation-registration.png`.
 
 ## Screenshots
 
@@ -101,4 +103,6 @@ Then replace this status with the result (for example "No errors or warnings to 
 | `screenshots/05-planner-mobile-375px.png` | Planner at phone width |
 | `screenshots/06-form-validation-errors.png` | Validation errors beside the controls, including a past date |
 | `screenshots/07-form-successful-submission.png` | Confirmation summary after a valid submission |
-| `screenshots/08-10-validation-*.png` | HTML validation results (still to be added) |
+| `screenshots/08-validation-index.png` | W3C validation result for index.html |
+| `screenshots/09-validation-planner.png` | W3C validation result for planner.html |
+| `screenshots/10-validation-registration.png` | W3C validation result for registration.html |
