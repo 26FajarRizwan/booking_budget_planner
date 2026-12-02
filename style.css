@@ -576,20 +576,34 @@ input[type="checkbox"] {
   margin-top: 12px;
 }
 
-.message {
-  margin: 0 0 10px 0;
-  padding: 8px 12px;
-  border-radius: 8px;
-  border: 1px solid transparent;
+.toast {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 50;
+  max-width: 420px;
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--green);
+  background-color: var(--panel-soft);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
 }
 
-.message:empty {
+.toast:empty {
   display: none;
 }
 
 .message-info {
   background-color: var(--panel-soft);
-  border-color: var(--green);
+  border-color: var(--green-light);
+}
+
+.message-warning {
+  background-color: #2e2810;
+  border-color: var(--gold);
+  color: var(--gold);
 }
 
 .message-error {
@@ -850,8 +864,10 @@ footer a:hover {
 /* ---------- Responsive layout ---------- */
 
 @media (max-width: 900px) {
+  /* minmax(0, 1fr) and not 1fr: a plain 1fr column cannot be narrower than
+     the plan table inside it, which made the page scroll sideways at 375px. */
   .planner-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .plan-column > section:first-child {
@@ -889,6 +905,24 @@ footer a:hover {
     grid-template-columns: 1fr;
   }
 
+  .plan-table {
+    font-size: 14px;
+  }
+
+  .plan-table th,
+  .plan-table td {
+    padding: 8px 4px;
+  }
+
+  .plan-table input {
+    width: 52px;
+  }
+
+  /* The unit price is still shown on each card; the row keeps its cost. */
+  .plan-table .col-price {
+    display: none;
+  }
+
   .field-row {
     display: block;
   }
@@ -903,6 +937,13 @@ footer a:hover {
 
   #membership-form {
     padding: 14px;
+  }
+
+  .toast {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
   }
 
   footer {

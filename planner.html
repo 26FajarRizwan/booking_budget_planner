@@ -66,13 +66,12 @@
         <!-- Selected items: rows are created by planner.js -->
         <section class="panel" id="plan-section" aria-labelledby="plan-heading">
           <h2 id="plan-heading">Your plan</h2>
-          <p id="plan-message" class="message" aria-live="polite"></p>
           <div class="table-wrap">
             <table class="plan-table">
               <thead>
                 <tr>
                   <th scope="col">Activity</th>
-                  <th scope="col" class="num">Price</th>
+                  <th scope="col" class="num col-price">Price</th>
                   <th scope="col">Seats</th>
                   <th scope="col" class="num">Cost</th>
                   <th scope="col"><span class="visually-hidden">Remove</span></th>
@@ -127,6 +126,10 @@
         </section>
       </div>
     </div>
+
+    <!-- Message about the last plan action. Fixed to the bottom of the screen so it
+         is visible from any card. Click it to close; it also closes after 7 seconds. -->
+    <p id="plan-message" class="toast" role="status" title="Click to close"></p>
   </main>
 
   <!-- Footer with the seal, page links and contact details -->
